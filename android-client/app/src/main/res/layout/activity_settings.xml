@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1a1a2e">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:text="Settings"
+            android:textColor="#58a6ff"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp" />
+
+        <!-- Server IP -->
+        <TextView
+            android:text="Server IP Address"
+            android:textColor="#c9d1d9"
+            android:textSize="13sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp" />
+        <EditText
+            android:id="@+id/etServerIp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="text"
+            android:hint="192.168.1.100"
+            android:textColor="#ffffff"
+            android:textColorHint="#666666"
+            android:background="@drawable/et_bg"
+            android:padding="10dp"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Server Port -->
+        <TextView
+            android:text="Server Port"
+            android:textColor="#c9d1d9"
+            android:textSize="13sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp" />
+        <EditText
+            android:id="@+id/etServerPort"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="number"
+            android:hint="9999"
+            android:textColor="#ffffff"
+            android:textColorHint="#666666"
+            android:background="@drawable/et_bg"
+            android:padding="10dp"
+            android:fontFamily="monospace"
+            android:layout_marginBottom="14dp" />
+
+        <!-- FPS -->
+        <TextView
+            android:text="Target FPS"
+            android:textColor="#c9d1d9"
+            android:textSize="13sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp" />
+        <Spinner
+            android:id="@+id/spinnerFps"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/et_bg"
+            android:paddingStart="10dp"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Quality -->
+        <TextView
+            android:text="JPEG Quality"
+            android:textColor="#c9d1d9"
+            android:textSize="13sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp" />
+        <Spinner
+            android:id="@+id/spinnerQuality"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/et_bg"
+            android:paddingStart="10dp"
+            android:layout_marginBottom="14dp" />
+
+        <!-- Resolution -->
+        <TextView
+            android:text="Resolution"
+            android:textColor="#c9d1d9"
+            android:textSize="13sp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="4dp" />
+        <Spinner
+            android:id="@+id/spinnerResolution"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/et_bg"
+            android:paddingStart="10dp"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end">
+
+            <Button
+                android:id="@+id/btnCancel"
+                android:layout_width="100dp"
+                android:layout_height="44dp"
+                android:text="Cancel"
+                android:backgroundTint="#333333"
+                android:textColor="#cccccc"
+                android:layout_marginEnd="8dp" />
+
+            <Button
+                android:id="@+id/btnSave"
+                android:layout_width="100dp"
+                android:layout_height="44dp"
+                android:text="Save"
+                android:backgroundTint="#0f3460"
+                android:textColor="#ffffff" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
